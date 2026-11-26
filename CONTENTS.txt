@@ -1,0 +1,12 @@
+Smart Canteen Queue Management — Latest Code Package
+
+Files:
+- main.py: final Python console application
+- canteen_orders.csv: CSV data file used by the application
+- README.md: setup, run instructions, implemented features and activity mapping
+- test_main.py: automated tests
+
+Requirements: Python 3.8 or later; no third-party packages.
+Run: python main.py
+Test: python -m unittest -v
+Keep main.py and canteen_orders.csv in the same folder.
